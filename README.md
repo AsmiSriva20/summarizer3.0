@@ -96,3 +96,6 @@ In the frontend directory:
 npm run dev
 
 The frontend application will be available at http://localhost:3000.
+
+Deployed App : https://summarizer3-0.vercel.app/
+
